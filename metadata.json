@@ -1,0 +1,6 @@
+{
+  "name": "Minecraft Vote Reminder",
+  "description": "Amintește-ți să votezi pe serverele tale preferate de Minecraft!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

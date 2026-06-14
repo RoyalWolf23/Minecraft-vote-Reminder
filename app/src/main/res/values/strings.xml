@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">Minecraft Vote Reminder</string>
+    <string name="add_server">Adaugă Server</string>
+    <string name="server_name">Nume Server</string>
+    <string name="vote_link">Link de Vot</string>
+    <string name="reset_interval">Interval resetare (ore)</string>
+    <string name="save">Salvează</string>
+    <string name="cancel">Anulează</string>
+    <string name="delete">Șterge</string>
+    <string name="error_empty_fields">Vă rugăm să completați toate câmpurile obligatorii.</string>
+    <string name="error_invalid_url">Introduceți un link de vot valid (ex: https://...).</string>
+    <string name="error_invalid_interval">Intervalul trebuie să fie un număr pozitiv (ex: 1 - 24 ore).</string>
+    <string name="ready_to_vote">Gata de Vot</string>
+    <string name="waiting_for_reset">În așteptare</string>
+    <string name="vote_now">Votează acum</string>
+    <string name="notifications_enabled">Notificări active</string>
+    <string name="no_servers">Nu ai adăugat niciun server de Minecraft. Apasă pe butonul de mai jos pentru a adăuga primul tău server!</string>
+    <string name="server_added_success">Serverul a fost adăugat cu succes!</string>
+    <string name="server_deleted_success">Serverul a fost șters.</string>
+    <string name="notification_channel_name">Minecraft Vote reminders</string>
+    <string name="notification_channel_desc">Canal de notificări pentru amintirea voturilor pe serverele Minecraft</string>
+    <string name="notification_title">Minecraft Vote Reminder!</string>
+    <string name="notification_text">Poți vota din nou pe serverul: %s</string>
+
+    <string name="tab_servers">Servere</string>
+    <string name="tab_history">Istoric</string>
+    <string name="tab_settings">Setări</string>
+    <string name="stats_active">Servere Active</string>
+    <string name="stats_available">Disponibile</string>
+    <string name="stats_total_votes">Total Voturi</string>
+    <string name="stats_title_panel">Statistici Voturi</string>
+    <string name="history_title_panel">Istoric Evenimente</string>
+    <string name="empty_history">Nu există voturi înregistrate în istoric. Apasă pe "Votează acum" pe un server pentru a adăuga primul vot!</string>
+    <string name="clear_history">Șterge Istoric</string>
+    <string name="history_deleted_success">Istoricul a fost curățat.</string>
+    <string name="settings_notif_title">Notificări Push Active</string>
+    <string name="settings_notif_desc">Primește amintiri pe telefon când este timpul să votezi din nou pe serverele dorite.</string>
+    <string name="settings_info_title">Despre Minecraft Vote Reminder</string>
+    <string name="settings_info_desc">Minecraft Vote Reminder te ajută să susții serverele tale preferate de Minecraft și să obții recompense maxime! Primești notificări instantanee când trec cele 12/24 de ore de la ultimul vot și poți deschide direct link-urile de vot.</string>
+    <string name="settings_version">Versiune</string>
+    <string name="settings_author">Dezvoltat în limba Română 🇷🇴</string>
+    <string name="confirm_history_clear">Ești sigur că dorești să ștergi istoricul complet al voturilor?</string>
+    <string name="yes">Da</string>
+    <string name="no">Nu</string>
+</resources>
